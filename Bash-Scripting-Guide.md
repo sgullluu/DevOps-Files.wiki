@@ -314,5 +314,119 @@ These permissions can be combined and manipulated using chmod to control access 
 
 ```./script.sh`
 ```
-#
-Top Command
+## 15. find - Search for Files and Directories
+The find command searches for files and directories in a directory hierarchy.
+
+### Usage
+
+`find [path] [expression]`
+### Examples
+Find all .txt files in the current directory and its subdirectories:
+
+
+`find . -name "*.txt"`
+Find files larger than 100MB:
+
+
+`find / -size +100M`
+## 16. top - Display System Processes
+The top command provides a dynamic, real-time view of running system processes.
+
+### Usage
+
+`top`
+
+### Notes
+* Press q to quit the top interface.
+
+* Use h within top to get help.
+
+## 17. free - Display Memory Usage
+The free command shows the amount of free and used memory in the system.
+
+### Usage
+
+`free [options]`
+
+Options
+-h: Display the output in human-readable format.
+-m: Show memory in megabytes.
+-g: Show memory in gigabytes.
+### Example
+
+`free -h`
+
+## 18. curl - Transfer Data from URLs
+The curl command transfers data from or to a server using various protocols.
+
+### Usage
+
+`curl [options] [URL]`
+
+### Options
+-O: Save the file with the same name as the remote file.
+-L: Follow redirects.
+-d: Send POST data.
+### Examples
+Download a file:
+
+
+`curl -O http://example.com/file.txt`
+
+Send POST data:
+
+
+`curl -d "param1=value1&param2=value2" http://example.com/resource`
+## 19. wget - Download Files
+The wget command retrieves files from the web.
+
+### Usage
+
+`wget [options] [URL]`
+Options
+-O: Specify the output file name.
+-q: Quiet mode (no output).
+-r: Recursive download.
+### Examples
+Download a file:
+
+
+`wget http://example.com/file.txt`
+Download a file and save it with a different name:
+
+
+`wget -O newname.txt http://example.com/file.txt`
+
+## 19. awk - Pattern Scanning and Processing Language
+The awk command is a powerful text processing language.
+
+### Usage
+
+`awk 'pattern { action }' [file]`
+Examples
+Print the second column of a file:
+
+`awk '{print }' file.txt`
+Sum the values in the first column:
+
+`awk '{sum += } END {print sum}' file.txt`
+## 20. grep - Search Text
+The grep command searches for patterns in files.
+
+### Usage
+
+`grep [options] pattern [file...]`
+Options
+-i: Ignore case.
+-r: Recursive search.
+-v: Invert match (select non-matching lines).
+### Examples
+Search for a pattern in a file:
+
+
+`grep "pattern" file.txt`
+Search recursively in a directory:
+
+
+`grep -r "pattern" /path/to/directory`
+
