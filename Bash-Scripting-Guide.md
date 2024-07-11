@@ -156,12 +156,16 @@ The man command displays the manual pages (documentation) for other commands in 
 
 ### Usage
 
-```man [command]```
+```
+man [command]
+```
 ## Example
 Display manual page for ls command:
 
 
-```man ls```
+```
+man ls
+```
 ### Notes
 Use man to get detailed information about command usage, options, and examples.
 Press q to exit from the manual page viewer.
@@ -203,23 +207,23 @@ Symbolic modes allow you to modify permissions in a symbolic and human-readable 
 
 ### User Types:
 
-u: User/Owner
-g: Group
-o: Others (everyone else)
-a: All (equivalent to ugo)
+* u: User/Owner
+* g: Group
+* o: Others (everyone else)
+* a: All (equivalent to ugo)
 
 ### Permission Types:
 
-r: Read
-w: Write
-x: Execute (for files, it means the file is executable; for directories, it means access to contents)
-X: Special execute (applies execute permission only if the file is a directory or already has execute permission for some user)
+* r: Read
+* w: Write
+* x: Execute (for files, it means the file is executable; for directories, it means access to contents)
+* X: Special execute (applies execute permission only if the file is a directory or already has execute permission for some user)
 
 ### Operators:
 
-+: Adds the specified permissions.
--: Removes the specified permissions.
-=: Sets the exact permissions specified, overriding the existing ones.
+* +: Adds the specified permissions.
+* -: Removes the specified permissions.
+* =: Sets the exact permissions specified, overriding the existing ones.
 
 ### Examples of Symbolic Modes
 Grant execute permission to the owner of a file:
@@ -246,19 +250,19 @@ Numeric modes provide a compact representation of permissions using a three-digi
 
 ### Permissions:
 
-4: Read (r)
-2: Write (w)
-1: Execute (x)
+* 4: Read (r)
+* 2: Write (w)
+* 1: Execute (x)
 ### Octal Values:
 
-0: No permission
-1: Execute only
-2: Write only
-3: Write and execute
-4: Read only
-5: Read and execute
-6: Read and write
-7: Read, write, and execute
+* 0: No permission
+* 1: Execute only
+* 2: Write only
+* 3: Write and execute
+* 4: Read only
+* 5: Read and execute
+* 6: Read and write
+* 7: Read, write, and execute
 Examples of Numeric Modes
 Set read, write, and execute permissions for the owner, and read-only for group and others:
 
@@ -327,10 +331,12 @@ Find all .txt files in the current directory and its subdirectories:
 
 
 `find . -name "*.txt"`
+
 Find files larger than 100MB:
 
 
 `find / -size +100M`
+
 ## 16. top - Display System Processes
 The top command provides a dynamic, real-time view of running system processes.
 
