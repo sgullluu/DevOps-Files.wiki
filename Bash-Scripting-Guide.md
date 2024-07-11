@@ -1,7 +1,6 @@
 
-# Bash Scripting Guide
 
-Basic Commands:
+# Basic Commands:
 ## 1. ls - List Directory Contents
 
 The `ls` command lists information about files and directories in the current directory.
@@ -14,29 +13,94 @@ ls [options] [file/directory]
 
 **Options**
 
--l: Long listing format, showing detailed information about files.
-
--a: Include hidden files and directories (those starting with .).
-
--h: Show file sizes in a human-readable format.
-
--t: List files sorted by modification time
-
-- ls / - List the contents of the root directory
+1. **-l**: Long listing format, showing detailed information about files.
+1. **-a**: Include hidden files and directories (those starting with .).
+1. **-h**: Show file sizes in a human-readable format.
+1. **-t**: List files sorted by modification time
+1. **-ls /**: - List the contents of the root directory
 
 Example
-```bash
+```
 ls -l
 ls -a /home/user
 ```
+## 2. cd - Change Directory
+The cd command changes the current working directory.
 
-```csharp
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
+### Usage
 ```
+cd [directory]
+```
+### Example
+
+```
+cd /home/user/Documents
+cd ..
+```
+## 3. mkdir - Make Directory
+The mkdir command creates a new directory.
+
+### Usage
+```
+mkdir [directory]
+```
+### Example
+```
+mkdir myfolder
+```
+## 4. cp - Copy Files and Directories
+The cp command copies files and directories.
+
+### Usage
+```
+cp [options] source destination
+```
+### Options
+-r: Copy directories recursively.
+### Example
+```
+cp file1.txt /tmp
+cp -r myfolder /backup
+```
+## 5. mv - Move or Rename Files and Directories
+The mv command moves or renames files and directories.
+
+### Usage
+```
+mv [options] source destination
+```
+### Example
+```
+mv file1.txt file2.txt
+mv file1.txt /tmp
+```
+## 6. rm - Remove Files and Directories
+The rm command removes files and directories.
+
+### Usage
+```
+rm [options] file/directory
+```
+#### Options
+-r: Remove directories and their contents recursively.
+-f: Force removal without confirmation.
+### Example
+```
+rm file1.txt
+rm -r myfolder
+```
+## 7. cat - Concatenate and Display Files
+The cat command reads files sequentially and outputs them to the standard output.
+
+### Usage
+
+```
+cat [options] file
+```
+### Example
+
+```cat file.txt```
+
 ## Creating a File
 
 - Use the **touch** command:
