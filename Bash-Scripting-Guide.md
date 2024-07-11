@@ -148,20 +148,50 @@ Notes
 ```
 touch is useful for creating placeholder files or updating timestamps for file management purposes.
 
-## Creating a File
-
-- Use the **touch** command:
-
- `touch filename.txt`
 
 
-## Man Command
 
-- Displays manual pages of other commands:
- 
-`man ls`
+## 10. man - Display Manual Pages
+The man command displays the manual pages (documentation) for other commands in Linux.
 
-The man ls command outputs the manual page for the ls command in Linux. It provides detailed information about how to use the ls command, including its various options and arguments
+### Usage
+
+```man [command]```
+## Example
+Display manual page for ls command:
+
+
+```man ls```
+### Notes
+Use man to get detailed information about command usage, options, and examples.
+Press q to exit from the manual page viewer.
+## 11. chmod - Change File Modes or Access Control
+The chmod command changes the file mode (permissions) of files or directories.
+
+### Usage
+
+```chmod [options] mode file... ```
+## Options
+-R: Recursively change file modes of directories and their contents.
+
+-v: Verbose mode, output a diagnostic for every file processed.
+
+-c: Like verbose mode, but only print changes.
+
+## Example
+Change the permissions of a file:
+
+
+```chmod u+x script.sh ```
+Change permissions recursively:
+
+
+```chmod -R 755 myfolder```
+Notes
+chmod is essential for controlling access to files and directories based on user, group, and others permissions.
+Mode can be represented in symbolic notation (e.g., u+x, g-w) or numeric mode (e.g., 755, 644).
+
+
 
 ## Writing a File
 
@@ -178,10 +208,6 @@ The man ls command outputs the manual page for the ls command in Linux. It provi
 - touch: Creates an empty file or updates the timestamp of an existing file.
 - vim: A text editor used to create and modify the content of a file.
 
-**Copying Content**
-
-- Use the **cp **command: cp source_file destination_file
-- For directories, use the -r option: cp -r source_directory destination_directory
 
 ## Shebang
 
@@ -193,11 +219,7 @@ The man ls command outputs the manual page for the ls command in Linux. It provi
 - bash (Bourne Again Shell): A widely-used shell that is backward-compatible with sh and includes many enhancements.
 - dash (Debian Almquist Shell): A lightweight and fast POSIX-compliant shell.
 
-## Echo Command
 
-- Outputs text to the terminal: 
-
-`echo "Hello, World!"`
 
 ## Executing a Shell Script
 
