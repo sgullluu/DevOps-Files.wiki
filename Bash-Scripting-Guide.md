@@ -225,25 +225,31 @@ X: Special execute (applies execute permission only if the file is a directory o
 Grant execute permission to the owner of a file:
 
 
-``` chmod u+x myfile ```
+``` 
+chmod u+x myfile
+ ```
 
 Remove write permission from all (owner, group, others):
 
 
-```chmod a-w myfile```
+```
+chmod a-w myfile
+```
 Set read and execute permissions for the owner and group:
 
 
+```
 chmod ug+rx myfile
+```
 Numeric Modes (Octal Representation)
 Numeric modes provide a compact representation of permissions using a three-digit octal number. Each digit corresponds to permissions for owner, group, and others, respectively:
 
-Permissions:
+### Permissions:
 
 4: Read (r)
 2: Write (w)
 1: Execute (x)
-Octal Values:
+### Octal Values:
 
 0: No permission
 1: Execute only
@@ -256,29 +262,24 @@ Octal Values:
 Examples of Numeric Modes
 Set read, write, and execute permissions for the owner, and read-only for group and others:
 
-bash
-Copy code
+
+```
 chmod 755 myfile
+```
+
 Set read and write permissions for owner, and read-only for group and others:
 
 
-``chmod 644 myfile``
+```
+chmod 644 myfile
+```
 Understanding Permissions
-Read (r): Allows viewing the contents of a file or listing contents of a directory.
-Write (w): Allows modifying the contents of a file or creating, renaming, or deleting files within a directory.
-Execute (x): Allows executing a file as a program or accessing files and directories within a directory.
+* Read (r): Allows viewing the contents of a file or listing contents of a directory.
+* Write (w): Allows modifying the contents of a file or creating, renaming, or deleting files within a directory.
+* Execute (x): Allows executing a file as a program or accessing files and directories within a directory.
 These permissions can be combined and manipulated using chmod to control access to files and directories on your system, ensuring security and proper management of resources.
 
-
-
-
-
-
-
-
-
-
-## Writing a File
+## 11.Writing a File
 
 - Use vi or vim: 
 
@@ -288,17 +289,17 @@ These permissions can be combined and manipulated using chmod to control access 
 - type :w to write (save) the file.
 - type :q to quit the editor.
 
-## Difference between Touch and Vim
+## 12.Difference between Touch and Vim
 
 - touch: Creates an empty file or updates the timestamp of an existing file.
 - vim: A text editor used to create and modify the content of a file.
 
 
-## Shebang
+## 13.Shebang
 
 - #!/bin/bash or #!/bin/sh specifies the interpreter to be used for executing the script.
 
-## Ksh, Bash, and Dash
+###Ksh, Bash, and Dash
 
 - ksh (KornShell): An advanced shell with scripting features and interactive use.
 - bash (Bourne Again Shell): A widely-used shell that is backward-compatible with sh and includes many enhancements.
@@ -306,40 +307,12 @@ These permissions can be combined and manipulated using chmod to control access 
 
 
 
-## Executing a Shell Script
+## 14.Executing a Shell Script
 
 - Make the script executable and run it: 
  
-`chmod +x script.sh `
-`./script.sh`
 
-## Granting Permissions
-
-- Use the chmod command to change file permissions: 
-`chmod 755 filename`
-
-4-> read
-3-> write
-1-> execute
-
-Checking Command History
-
-- Use the history command: history
-
-Creating Folders
-
-- Use the mkdir command: mkdir new_folder
-
-Changing Directory
-
-- Use the cd command: cd /path/to/directory
-
-Writing a Simple Shell Script
-
-- A basic script example: #!/bin/bash echo "Hello, World!"
-
-Checking CPU and RAM
-
-- Use commands like top, htop, or free: top free -h
-
+```./script.sh`
+```
+#
 Top Command
