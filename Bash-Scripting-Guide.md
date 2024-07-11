@@ -101,6 +101,53 @@ cat [options] file
 
 ```cat file.txt```
 
+
+## 8. echo - Display Text
+The echo command is used to display a line of text or a string of characters on the terminal.
+
+### Usage
+```echo [options] [string...]```
+
+## Options
+-n: Do not output the trailing newline.
+
+-e: Enable interpretation of backslash escapes (e.g., \n for newline).
+## Examples
+Display a simple message:
+
+```echo "Hello, World!"```
+Use with options:
+
+```echo -n "Today is "
+echo "Monday"
+```
+
+## 9. touch - Create Empty Files and Update Timestamps
+The touch command creates empty files or updates the access and modification timestamps of existing files.
+
+### Usage
+```
+touch [options] [file...]
+```
+### Options
+-a: Change only the access time.
+-m: Change only the modification time.
+-c: Do not create any files.
+-d: Use a specified time instead of the current time.
+### Examples
+Create a new empty file:
+
+```
+touch newfile.txt
+```
+Update the timestamp of an existing file:
+
+```
+touch -m existingfile.txt
+Notes
+```
+touch is useful for creating placeholder files or updating timestamps for file management purposes.
+
 ## Creating a File
 
 - Use the **touch** command:
